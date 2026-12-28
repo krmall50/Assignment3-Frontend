@@ -1,0 +1,1 @@
+export interface Field { id:number; name:string; location:string; areaHa:number; crop:string; soil:string; season:string }
